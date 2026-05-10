@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi 👋, I'm Srinivas H
 
-<!--
-**Srinivash333/Srinivash333** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Pre-Final Year AIML Student at NIE Mysore
 
-Here are some ideas to get you started:
+💻 Passionate about Full Stack Development and Machine Learning
+🚀 MERN Stack Developer | Java | Python | SQL | DSA
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🛠️ Skills & Technologies
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=mongodb,express,react,nodejs,java,python,mysql,javascript,html,css,git,github,vscode" />
+</p>
+
+---
+
+## 📌 About Me
+
+* 💡 Interested in Full Stack Development and AI
+* 🌱 Exploring advanced Machine Learning concepts
+* 📚 Practicing DSA and problem solving
+* 🚀 Building scalable web applications using MERN Stack
+
+---
+
+⭐ Always learning and building.
