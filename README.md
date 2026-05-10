@@ -26,9 +26,19 @@
 
 ## 📫 Connect With Me
 
-* GitHub: https://github.com/Srinivash333
-* LinkedIn: https://www.linkedin.com/in/srinivas-h-9209b02a6/
-* Email: srinivash044gmail.com
+<p align="left">
+  <a href="https://github.com/Srinivash333" target="_blank">
+    <img src="https://skillicons.dev/icons?i=github" height="45" />
+  </a>
+
+  <a href="https://www.linkedin.com/in/srinivas-h-9209b02a6/" target="_blank">
+    <img src="https://skillicons.dev/icons?i=linkedin" height="45" />
+  </a>
+
+  <a href="mailto:srinivash044gmail.com">
+    <img src="https://skillicons.dev/icons?i=gmail" height="45" />
+  </a>
+</p>
 
 ---
 
