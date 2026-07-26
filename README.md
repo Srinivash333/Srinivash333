@@ -1,6 +1,6 @@
 # Hi 👋, I'm Srinivas H
 
-### Pre-Final Year AIML Student at NIE Mysore
+### Final Year AIML Student at NIE Mysore
 
 💻 Passionate about Full Stack Development and Machine Learning
 🚀 MERN Stack Developer | Java | Python | SQL | DSA
